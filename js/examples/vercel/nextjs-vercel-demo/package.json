@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^0.0.36",
-    "ai": "^3.2.23",
+    "ai": "^5.0.52",
     "composio-core": "0.1.6-0",
     "dotenv": "^16.4.5",
     "next": "14.2.5",
