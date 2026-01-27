@@ -13,6 +13,6 @@
   },
   "dependencies": {
     "composio-core": "0.1.8",
-    "hono": "^4.2.5"
+    "hono": "^4.11.7"
   }
 }
